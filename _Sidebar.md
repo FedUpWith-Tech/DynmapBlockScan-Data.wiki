@@ -1,2 +1,2 @@
-[[Home]]
-[[Currently Supported Mods]]
+**[[Home]]**  
+**[[Currently Supported Mods]]**
