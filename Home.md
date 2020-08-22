@@ -8,7 +8,7 @@ I will try my best to keep the [wiki](https://github.com/FedUpWith-Tech/DynmapBl
 ## How to use this repo?
 
 ### Adding the modded textures to your server
-  1. Download the model files for each of your installed mods for the applicable versions
+  1. Download the model files for each of your installed mods for the applicable versions NOTE: most textures don't change from version to version so most models will work from version to version if the specific version for your mod is not available.
   2. Place the downloaded files directly into the `dynmap/renderdata/` folder (note: don't place them in the modsupport folder) 
   3. Restart your server
 
